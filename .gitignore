@@ -1,0 +1,4 @@
+.env
+public/uploads/profil/*
+public/uploads/bukti/*
+!public/uploads/**/.gitkeep
